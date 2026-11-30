@@ -14,7 +14,7 @@ struct Empolyee
 
 class Program
 {
-     void Main()
+    void Main()
     {
 
 
@@ -30,10 +30,11 @@ class Program
         System.Console.WriteLine(e2.Age);
 
 
-// FOR VAR KEYWORD
+        // FOR VAR KEYWORD
+        //VAR ONLY USES IN LOCAL OR GLOBAL DECLARATION NOT IN PARAMETERS
 
-VarKeyword w = new VarKeyword();
-w.varKey();
+        VarKeyword w = new VarKeyword();
+        w.varKey();
 
 
 
@@ -52,13 +53,26 @@ class Program1
         //PHLE CLASS KA OBJECT BANEGA Q KE TM NE ALG FILE MEIN CLASS BANAI HAI 
 
 
-// ok PASS BY VALUE ASE KM KRTA HAI KE METHOD DOSRI JAGHA PRHA HO PHIR USKI
-// VALUE KA REFERENCE MAIN ME CALL KRDEIN ISKO AP PASS BY VALUE KEHTE HEIN 
+        // ok PASS BY VALUE ASE KM KRTA HAI KE METHOD DOSRI JAGHA PRHA HO PHIR USKI
+        // VALUE KA REFERENCE MAIN ME CALL KRDEIN ISKO AP PASS BY VALUE KEHTE HEIN 
 
         int value = 4;
         PassVal obj = new PassVal();
         obj.PassByValue(value);
 
         System.Console.WriteLine(value);
+
+
+
+        //FOR PASS BY REFERENCE
+        int value1 = 3;
+        //   PassVal obj = new PassVal();
+        obj.PassByRef(ref value1);
+
+
+        System.Console.WriteLine(value1);
+
+
+
     }
 }
