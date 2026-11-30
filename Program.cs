@@ -74,7 +74,12 @@ class Program1
 
         System.Console.WriteLine(value1);
 
-
+C1 obj1 = new C1();
+obj1.Show();
+C2 obj2 = new C2();
+obj2.Show1();
+C3 obj3 = new C3();
+obj3.Show1();
 
     }
 }
@@ -132,3 +137,39 @@ class Employee1
 
 
 };
+
+
+
+
+
+
+//MULTI LEVEL INHERITANCE
+ 
+//IT'S BASE CLASS
+class C1
+{
+    public void Show()
+    {
+        System.Console.WriteLine("I'm from base class!");
+    }
+}
+
+//IT'S INTERMEDIATE CLASS
+class C2:C1
+{
+    public void Show1()
+    {
+        System.Console.WriteLine("I'm from intermediate class!");
+    }
+}
+
+
+
+//IT'S DERIVED CLASS
+class C3:C2
+{
+    public void Show2()
+    {
+        System.Console.WriteLine("I'm from dervied class!");
+    }
+}
