@@ -3,6 +3,9 @@
 // THEN BY MULTIPLYING OR REFERENCING IT'S VALUE WE WILL GET 
 //DIFFERENT DATA WHEN YOU UPDATE THE MAIN REFERNCE DATA!
 
+
+//VALUE TYPE KA OBJECT STACK MEMORY MEIN BNTA HAI 
+// JBKE REFERENCE TYPE KA OBJECT HEAP MEMORY MEIN BNTA HAI 
 struct Empolyee
 {
     public int Salary;
@@ -21,13 +24,17 @@ class Program
         Empolyee e1 = e;
         Empolyee e2 = e;
         e.Age = 23;
+        System.Console.WriteLine(e.Age);
         System.Console.WriteLine(e1.Age);
+
         System.Console.WriteLine(e2.Age);
 
-        System.Console.WriteLine(e.Age);
 
+// FOR VAR KEYWORD
 
-
+VarKeyword w = new VarKeyword();
+w.varKey();
 
     }
 }
+
