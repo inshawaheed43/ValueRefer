@@ -6,6 +6,8 @@
 
 //VALUE TYPE KA OBJECT STACK MEMORY MEIN BNTA HAI 
 // JBKE REFERENCE TYPE KA OBJECT HEAP MEMORY MEIN BNTA HAI 
+using System.Formats.Asn1;
+
 struct Empolyee
 {
     public int Salary;
@@ -76,3 +78,57 @@ class Program1
 
     }
 }
+
+
+class VisitingEmployee : Employee1
+{
+    // public int VisitingSalary;
+    // public int VisitingHours;
+}
+
+class PermanentEmployee : Employee1
+{
+    // public int PermanentSalary;
+    // public int PermanentHours;
+
+
+}
+
+class Employee1
+{
+
+    public int EmpId;
+    public string? EmpName;
+    public int EmpAge;
+    public int EmpContactNo;
+
+
+     void Main()
+    {
+
+        //FOR PERMANENT STAFF
+        PermanentEmployee Asad = new PermanentEmployee();
+        Asad.EmpName = "Asad";
+        Asad.EmpAge = 12;
+        Asad.EmpContactNo = 123456789;
+        Asad.EmpId = 3;
+        System.Console.WriteLine(Asad.EmpName);
+        System.Console.WriteLine(Asad.EmpAge);
+        System.Console.WriteLine(Asad.EmpContactNo);
+        System.Console.WriteLine(Asad.EmpId);
+        // FOR VISITING STAFF
+        VisitingEmployee Abdullah = new VisitingEmployee();
+        Abdullah.EmpName = "Abdullah";
+        Abdullah.EmpAge = 32;
+        Abdullah.EmpContactNo = 543223554;
+        Abdullah.EmpId = 2;
+        System.Console.WriteLine(Abdullah.EmpName);
+        System.Console.WriteLine(Abdullah.EmpAge);
+        System.Console.WriteLine(Abdullah.EmpContactNo);
+        System.Console.WriteLine(Abdullah.EmpId);
+
+
+    }
+
+
+};
