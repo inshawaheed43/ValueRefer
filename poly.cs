@@ -24,6 +24,8 @@
 
 //BELOW IS IT'S EXAMPLE!
 // THESE 3 METHODS ARE DIFFERENT IN THEIR OWN WAY
+using System.ComponentModel.Design;
+
 class Pro
 {
     
@@ -63,7 +65,7 @@ class Child:Parent
 class Poly
 {
 
-    static void Main()
+     void Main()
     {
         Child c1 = new Child();
         c1.showww();
@@ -80,31 +82,45 @@ class Poly
 // METHOD OEVRRIDING INCLUDES HAVING SAME METHODS/FUNCTION IN PARENT AND 
 // CHILD CLASS ALSO CONTAINING SAME PARAMETERS
 
+
+//BUT THE METHOD INPARENT CLASS CAN BE VIRTUAL OR ABSTRACT
+
 // EXAMPLE
 
+
+
+// VIRTUAL FUNCTIONS
 class Parent1
 {
-    public void Insha(int s)
+    public virtual void Insha()
+
     {
-        
+    System.Console.WriteLine("This is Parent 1 class");    
     }
     
 }
-class Child1
+class Child1:Parent1
 {
-    public void Insha(int s)
+    // public new void Insha()
+    // {
+    //     System.Console.WriteLine("Ths is Child class 1");
+    // }
+     public override void Insha()
     {
-        
+        System.Console.WriteLine("Ths is Child class 1");
     }
     
 }
-// 
-// 
-// 
-// 
-// 
 
-
+class FTP
+{
+    static void Main()
+    {
+        Parent1 p = new Child1();
+        p.Insha();
+        Console.ReadLine();
+    }
+}
 
 
 
