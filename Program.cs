@@ -49,7 +49,7 @@ class Program
 
 class Program1
 {
-    static void Main()
+     void Main()
     {
 
         //PHLE CLASS KA OBJECT BANEGA Q KE TM NE ALG FILE MEIN CLASS BANAI HAI 
