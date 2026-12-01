@@ -1,6 +1,12 @@
 //WE'VE TWO MAIN TYPES OF POLYMORPHISM 
 // STATIC AND DYNAMIC 
 
+
+
+
+
+
+//_________________________________________________________
 //STATIC POLYMORPHISM (COMPILE TIME POLYMORPHISM )
 // THE MECHANISM OF LINKING A FUNCTON WITH AN OBJECT DURING CIMPLE TIME 
 // IS CALLLED STATIC POLYMORPHISM 
@@ -36,11 +42,59 @@ class Pro
         
     }
 }
+// ________________________________________________
+
+//METHOD HIDING 
+//METHOD HIDING OCURS WHEN BOTH CLASSES CONTAIN SAME NAME FUNCTIONS OR METHDOS 
+class Parent
+{ public void showww()
+    {
+        System.Console.WriteLine("I'm parent");
+    }
+    
+}
+class Child:Parent
+{
+    public new void showww()
+    {
+        System.Console.WriteLine("I'm child");
+    }
+}
 class Poly
 {
 
     static void Main()
     {
-        
+        Child c1 = new Child();
+        c1.showww();
     }
 }
+// _________________________________________________
+
+
+// _________________________________________________
+// DYNAMIC OR RUNTIME POLYMORPHISM 
+//IT'S CAN BE ACHIEVED BY METHOD OVERRIDING 
+// 
+// METHOD OVERRIDING ALLOWS YOU TO HAVE VIRTUAL AND ABSTRACT METHODS
+
+// 
+// 
+// 
+// 
+// 
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 
+// 
