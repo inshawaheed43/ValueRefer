@@ -77,7 +77,27 @@ class Poly
 //IT'S CAN BE ACHIEVED BY METHOD OVERRIDING 
 // 
 // METHOD OVERRIDING ALLOWS YOU TO HAVE VIRTUAL AND ABSTRACT METHODS
+// METHOD OEVRRIDING INCLUDES HAVING SAME METHODS/FUNCTION IN PARENT AND 
+// CHILD CLASS ALSO CONTAINING SAME PARAMETERS
 
+// EXAMPLE
+
+class Parent1
+{
+    public void Insha(int s)
+    {
+        
+    }
+    
+}
+class Child1
+{
+    public void Insha(int s)
+    {
+        
+    }
+    
+}
 // 
 // 
 // 
